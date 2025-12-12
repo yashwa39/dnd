@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0B0E14;
+  --foreground: #EDEDED;
+  --obsidian: #0B0E14;
+  --ether-gold: #D4AF37;
+  --mana-blue: #00F2FF;
+  --parchment: #F4E4BC;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-obsidian: var(--obsidian);
+  --color-ether-gold: var(--ether-gold);
+  --color-mana-blue: var(--mana-blue);
+  --color-parchment: var(--parchment);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Georgia', 'Times New Roman', serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--obsidian);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ether-gold);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8941F;
+}
+
+/* Glassmorphism effect */
+.glass {
+  background: rgba(13, 18, 28, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+/* Glow effect */
+.glow {
+  box-shadow: 0 0 20px rgba(0, 242, 255, 0.5);
+}
+
+/* Parchment texture */
+.parchment {
+  background: linear-gradient(
+    90deg,
+    rgba(244, 228, 188, 0.1) 0%,
+    rgba(244, 228, 188, 0.05) 50%,
+    rgba(244, 228, 188, 0.1) 100%
+  );
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+/* Typing animation */
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes blink {
+  from, to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: var(--mana-blue);
+  }
+}
